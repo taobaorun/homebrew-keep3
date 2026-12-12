@@ -1,6 +1,6 @@
 cask "keep3" do
-  version "1.0.5"
-  sha256 "6ed1d487f0979f1413cc9c028ac64eb1561324904a99f7c78879eb51e4a439bb"
+  version "1.0.6"
+  sha256 "a77cd1d02cd373102ec89bb47d54d83a45ffe5662e81610e808bafff28092801"
 
   url "https://github.com/taobaorun/keep3/releases/download/v#{version}/Keep3-#{version}.dmg"
   name "Keep3"
